@@ -1,0 +1,2 @@
+# 无需额外依赖
+# Python 3.6+ 自带tkinter和urllib
